@@ -374,5 +374,13 @@
     "type": "fair",
     "image": "dress/dress-03.jpg",
     "recycled": true
+  },
+  {
+    "id": "fair-mock-ceremony",
+    "postedAt": "2026-11-19T01:00:47.296Z",
+    "theme": "chapel",
+    "type": "fair",
+    "image": "chapel/chapel-04.jpg",
+    "recycled": true
   }
 ]
