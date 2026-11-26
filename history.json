@@ -390,5 +390,13 @@
     "type": "fair",
     "image": "fair/fair-05.jpg",
     "recycled": true
+  },
+  {
+    "id": "fair-weekend",
+    "postedAt": "2026-11-26T01:00:49.054Z",
+    "theme": "fair",
+    "type": "fair",
+    "image": "fair/fair-02.jpg",
+    "recycled": true
   }
 ]
