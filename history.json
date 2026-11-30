@@ -398,5 +398,13 @@
     "type": "fair",
     "image": "fair/fair-02.jpg",
     "recycled": true
+  },
+  {
+    "id": "fair-budget",
+    "postedAt": "2026-11-30T01:00:44.861Z",
+    "theme": "fair",
+    "type": "fair",
+    "image": "fair/fair-04.jpg",
+    "recycled": true
   }
 ]
