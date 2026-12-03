@@ -414,5 +414,13 @@
     "type": "fair",
     "image": "fair/fair-05.jpg",
     "recycled": true
+  },
+  {
+    "id": "fair-firsttime",
+    "postedAt": "2026-12-03T01:00:54.041Z",
+    "theme": "fair",
+    "type": "fair",
+    "image": "fair/fair-01.jpg",
+    "recycled": true
   }
 ]
