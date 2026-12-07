@@ -438,5 +438,13 @@
     "type": "fair",
     "image": "venue/venue-07.jpg",
     "recycled": true
+  },
+  {
+    "id": "fair-online",
+    "postedAt": "2026-12-07T15:06:39.993Z",
+    "theme": "fair",
+    "type": "fair",
+    "image": "fair/fair-03.jpg",
+    "recycled": true
   }
 ]
