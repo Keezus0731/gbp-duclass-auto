@@ -430,5 +430,13 @@
     "type": "fair",
     "image": null,
     "recycled": true
+  },
+  {
+    "id": "fair-coordinate",
+    "postedAt": "2026-12-07T01:00:48.278Z",
+    "theme": "venue",
+    "type": "fair",
+    "image": "venue/venue-07.jpg",
+    "recycled": true
   }
 ]
