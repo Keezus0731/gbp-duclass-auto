@@ -18,8 +18,17 @@ const history = fs.existsSync(historyPath) ? read('history.json') : [];
 // 二重投稿防止：同じJST日付の投稿が既にあればスキップ（保険cronが複数回発火しても1日1本）
 const jstDate = (ms) => new Date(ms + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const todayJST = jstDate(Date.now());
-if (!process.env.DRY_RUN && history.some((h) => jstDate(new Date(h.postedAt).getTime()) === todayJST)) {
-  console.log(`本日(${todayJST} JST)は既に投稿済みのためスキップします。`);
+// 契約終了日(until, JST)を過ぎたら投稿しない
+if (config.until && todayJST > config.until) {
+  console.log(`契約終了(${config.until})のため投稿を停止しています。`);
+  process.exit(0);
+}
+// 二重投稿防止：前回投稿から48時間以内ならスキップ。
+// GitHubのスケジュール遅延で実行がJSTの日付をまたぐと「同一JST日」判定が効かず余分に投稿されるため、経過時間で見る。
+const lastAt = history.reduce((m, h) => Math.max(m, new Date(h.postedAt).getTime() || 0), 0);
+const hoursSince = lastAt ? (Date.now() - lastAt) / 3600000 : Infinity;
+if (!process.env.DRY_RUN && hoursSince < 48) {
+  console.log(`前回投稿から${hoursSince.toFixed(1)}時間のためスキップします（48時間ガード）。`);
   process.exit(0);
 }
 
