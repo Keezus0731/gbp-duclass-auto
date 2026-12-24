@@ -478,5 +478,13 @@
     "type": "fair",
     "image": "fair/fair-04.jpg",
     "recycled": true
+  },
+  {
+    "id": "top-dress-import",
+    "postedAt": "2026-12-24T01:00:39.531Z",
+    "theme": "dress",
+    "type": "top",
+    "image": "dress/dress-01.jpg",
+    "recycled": true
   }
 ]
